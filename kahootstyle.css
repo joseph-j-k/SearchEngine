@@ -1,0 +1,47 @@
+.container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    background-color: #46178f;
+    height: 100vh;
+    width: 100%;
+    margin: 0;
+    font-size: 75px;
+    text-align: center;
+}
+
+h1 {
+    color: white;
+    display: inline;
+    margin: 0 2px;
+}
+
+table {
+    background-color: white;
+    margin-top: 20px;
+    border-collapse: collapse;
+    border-radius:10px;
+ }
+
+td {
+    padding: 10px;
+}
+
+input[type="text"],
+input[type="password"] {
+    width: 50%;
+    padding: 10px;
+}
+
+input[type="submit"] {
+    padding: 8px 16px;
+    background-color: #5a1ccf;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover {
+    background-color: #3f139b;
+}
